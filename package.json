@@ -1,0 +1,24 @@
+{
+  "name": "support-triage-agent",
+  "version": "0.1.0",
+  "description": "MCP server and eval harness for an AI support-triage agent that diagnoses email-deliverability tickets with evidence, behind a human approval gate. Synthetic data only.",
+  "scripts": {
+    "gen-data": "tsx src/data/write-dataset.ts",
+    "start": "tsx src/server/stdio.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}

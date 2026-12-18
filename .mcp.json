@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "support-triage": {
+      "command": "npx",
+      "args": ["tsx", "src/server/stdio.ts"]
+    }
+  }
+}
